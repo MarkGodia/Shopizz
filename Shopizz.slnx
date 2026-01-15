@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Shopizz/">
+    <Project Path="Domain/Shopizz.Domain.csproj" />
+    <Project Path="Shopizz.Infrastructure/Shopizz.Infrastructure.csproj" Id="493f3d58-7aaa-4b60-b61d-24cc08499ce0" />
+  </Folder>
+</Solution>
